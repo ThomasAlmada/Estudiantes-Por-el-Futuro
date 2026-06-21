@@ -1,0 +1,6 @@
+{
+  "name": "epef.arg.",
+  "description": "Estudiantes por el Futuro Argentina • Red de representación y participación democrática estudiantil, pliego de mociones, leyes, estatutos, colegios, bancas e historial de asistencias y sanciones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
